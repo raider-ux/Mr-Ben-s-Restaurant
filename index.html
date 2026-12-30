@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the most delicious, cost-efficient restaurant on the nigerian market.">
+    <meta name="author" content="raider designs">
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./images/Icon.png">
+
+    <!--Luckiest Guy & inter font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+
+    <title>Mr Ben's Kitchen</title>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#"><img class="logo" src="./images/The_Main.png" alt="main-logo"></a>
+      <ul class="nav-links">
+        <li>
+          <ul>
+            
+            <li></li>
+          </ul>
+        </li>
+        <li>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#footer">More</a></li>
+          </ul>
+        </li>
+        <li>
+          <ul>
+            <li><a class="order-link" href="#order">Order Now ➔</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <h1>Goodbye to tasteless and overpriced food</h1>
+      <p>For the nigerian student who values quality and quantity food at affordable prices</p>
+      <a href="#order">Order a plate or 10 ➔</a>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <h2>Our Menu</h2>
+      <p> Our ingredients begin their journey in Nigeria's finest 
+agricultural markets, from the fresh produce markets of
+ Mile 12 to the rich food markets of Oyingbo and Iddo. 
+ We celebrate the abundance of local farms, carefully 
+ selected produce and quality food suppliers, bringing 
+ together fresh ingredients that make every meal worth coming back for.</p>
+
+      <div class="cards">
+
+        <div class="card">
+          <img src="./images/fried-rice.jpg" alt="fried-rice">
+          <h3>Fried Rice & Chicken</h3> 
+          <p><span class="crossed">3000N</span><span class="bold">2500N</span><span class="discount">discounted</span></p>
+        </div>
+
+        <div class="card">
+          <img src="./images/jollof-rice.jpg" alt="jollof-rice">
+          <h3>Jollof Rice & Chicken</h3> 
+          <p><span class="crossed">3000N</span><span class="bold">2500N</span><span class="discount">discounted</span></p>
+        </div>
+
+        <div class="card">
+          <img src="./images/jollof-spag2.jpg" alt="jollof-Spaghetti">
+          <h3>Jollof Spaghetti</h3> 
+          <p><span class="crossed">3500N</span><span class="bold">2700N</span><span class="discount">discounted</span></p>
+        </div>
+
+        <div class="card">
+          <img src="./images/coleslaw.jpg" alt="coleslaw">
+          <h3>Coleslaw</h3> 
+          <p><span class="crossed">1000N</span><span class="bold">500N</span><span class="discount">discounted</span></p>
+        </div>
+
+        <div class="card">
+          <img src="./images/white-rice3.jpg" alt="white-rice">
+          <h3>White Rice & Chicken</h3> 
+          <p><span class="crossed">2700N</span><span class="bold">2500N</span><span class="discount">discounted</span></p>
+        </div>
+
+      
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <h2>Our Food Gallery</h2>
+      <p>Warning: This gallery might make you hungry. 
+        Take a look at the good stuff coming out of our kitchen!</p>
+      <div class="gallery">
+        <img src="./images/white-rice.jpg" alt="white-rice">
+        <img src="./images/concussion-rice.jpg" alt="concussion-rice" loading="lazy">
+        <img src="./images/jollof-spag.jpg" alt="jollof-spag" loading="lazy">
+        <img src="./images/jollof-spag2.jpg" alt="jollof-spag2" loading="lazy">
+        <img src="./images/jollof-rice.jpg" alt="jollof-rice" loading="lazy">
+        <img src="./images/fried-rice3.jpg" alt="fried-rice2" loading="lazy">
+        <img src="./images/fried-rice2.jpg" alt="fried-rice3" loading="lazy">
+        <img src="./images/fried-rice.jpg" alt="fried-rice" loading="lazy">
+        <img src="./images/coleslaw.jpg" alt="coleslaw.jp" loading="lazy">
+        <img src="./images/fried-rice.jpg" alt="fried-rice1" loading="lazy">
+        <img src="./images/white-rice2.jpg" alt="white-rice" loading="lazy">
+        <img src="./images/white-rice3.jpg" alt="white-rice" loading="lazy">
+
+    </div>
+    </section>
+
+    <section class="order-now" id="order">
+      <h2>Order a plate or 10</h2>
+      <div class="order-form">
+        <form action="#" method="post">
+          <label for="name">Name:</label>
+          <input id="name" type="text" name="name" required>
+          <label for="email">Email:</label>
+          <input id="email" type="email" name="email" required>
+          <label for="phone">Phone number:</label>
+          <input id="phone" type="tel" name="phone number" required>
+          <label for="order-desc">Describe your order:</label>
+          <textarea id="order-desc" rows="3" type="text" name="order description" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-div-1">
+      <div class="footer-links">
+        <h3>Useful links:</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#order">Order</a></li>
+          <li><a href="#footer">More</a></li>
+        </ul>
+      </div>
+      
+      <div class="contact-info">
+        <h3>Follow Raider designs:</h3>
+        <div>
+          <a href="https://www.github.com/raider-ux/"  target="_blank"><img class="footer-icon" src="../images/github.png" alt="github"></a>
+          <a href="https://www.instagram.com/raiiderdesigns/"  target="_blank"><img class="footer-icon" src="../images/instagram.png" alt="instagram"></a>
+          <a href="https://x.com/raiiderdesigns/" target="_blank"><img class="footer-icon" src="../images/x.png" alt="x" ></a>
+        </div>
+      </div>
+    </div>
+    <h3>© Mr Ben's Kitchen & Raider Designs 2027</h3>
+    <div class="top">
+      <a class="top-link" href="#top">To the top</a>
+    </div>
+  </footer> 
+
+</body>
+</html>
