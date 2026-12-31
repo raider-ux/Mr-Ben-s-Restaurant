@@ -395,6 +395,10 @@ Big screens
         height:4rem;
     }
 
+    .hero {
+        font-size:1rem;
+    }
+
     .nav-links a {
         font-size: 1rem;
     }
@@ -404,6 +408,10 @@ Big screens
     .navbar {
         flex-direction: row;
         padding: 0 0 0 20px;
+    }
+
+    .hero {
+        font-size:1.2rem;
     }
 
     .nav-links {
@@ -417,12 +425,13 @@ Big screens
         border-radius: 40px;
         background:var(--secondary);
         color: var(--black);
-        padding: 2px 20px;
+        padding: 5px 20px 2px 20px;
+        font-family:'Luckiest Guy', cursive;
     }
 
     .order-link:hover.order-link:hover {
         background-color: var(--black);
-            color:var(--secondary);
+        color:var(--secondary);
     }
 
     .logo {
